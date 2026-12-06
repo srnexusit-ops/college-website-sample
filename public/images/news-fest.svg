@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Prakriti 2027">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A56A2D"/><stop offset="1" stop-color="#5C3A14"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".08"/></pattern></defs>
+<rect width="800" height="450" fill="url(#g)"/><rect width="800" height="450" fill="url(#d)"/>
+<circle cx="640" cy="126.00000000000001" r="54" fill="#E0A526" opacity=".35"/>
+<path d="M0 450 L0 357.66319444444446 L178.89497599451303 357.66319444444446 L178.89497599451303 344.8078703703704 L277.4279835390946 344.8078703703704 L277.4279835390946 358.75810185185185 L471.7512860082304 358.75810185185185 L471.7512860082304 282.8472222222223 L649.375171467764 282.8472222222223 L649.375171467764 335.4085648148148 L823.9827674897118 335.4085648148148 L800 450 Z" fill="#0b1f36" opacity=".45"/>
+<text x="400" y="225" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#fff" opacity=".92">Prakriti 2027</text>
+
+</svg>

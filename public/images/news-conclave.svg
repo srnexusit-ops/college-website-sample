@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Industry Conclave">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3E8A8A"/><stop offset="1" stop-color="#1F4E5F"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".08"/></pattern></defs>
+<rect width="800" height="450" fill="url(#g)"/><rect width="800" height="450" fill="url(#d)"/>
+<circle cx="640" cy="126.00000000000001" r="54" fill="#E0A526" opacity=".35"/>
+<path d="M0 450 L0 311.27199074074076 L61.222479423868315 311.27199074074076 L61.222479423868315 363.69444444444446 L185.25171467764062 363.69444444444446 L185.25171467764062 324.5891203703704 L349.47453703703707 324.5891203703704 L349.47453703703707 357.28935185185185 L543.3765432098766 357.28935185185185 L543.3765432098766 345.12847222222223 L607.8013545953361 345.12847222222223 L607.8013545953361 236.4398148148148 L789.7654320987655 236.4398148148148 L789.7654320987655 299.556712962963 L866.161779835391 299.556712962963 L800 450 Z" fill="#0b1f36" opacity=".45"/>
+<text x="400" y="225" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#fff" opacity=".92">Industry Conclave</text>
+
+</svg>

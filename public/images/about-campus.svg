@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Main Academic Block">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3E8A8A"/><stop offset="1" stop-color="#1F4E5F"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".08"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#g)"/><rect width="1200" height="800" fill="url(#d)"/>
+<circle cx="960" cy="224.00000000000003" r="96" fill="#E0A526" opacity=".35"/>
+<path d="M0 800 L0 560.7921810699588 L134.23996913580248 560.7921810699588 L134.23996913580248 545.8395061728395 L321.78052126200276 545.8395061728395 L321.78052126200276 519.2818930041153 L436.3047839506173 519.2818930041153 L436.3047839506173 478.156378600823 L581.3724279835392 478.156378600823 L581.3724279835392 561.7222222222222 L696.3455932784638 561.7222222222222 L696.3455932784638 464.7942386831276 L877.8703703703704 464.7942386831276 L877.8703703703704 611.0761316872428 L970.247170781893 611.0761316872428 L970.247170781893 526.4938271604938 L1058.0233196159122 526.4938271604938 L1058.0233196159122 652.5288065843622 L1134.1412037037037 652.5288065843622 L1134.1412037037037 639.5514403292182 L1296.9753086419753 639.5514403292182 L1200 800 Z" fill="#0b1f36" opacity=".45"/>
+<text x="600" y="400" text-anchor="middle" font-family="Georgia,serif" font-size="67" fill="#fff" opacity=".92">Main Academic Block</text>
+<text x="600" y="466.6666666666667" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" fill="#fff" opacity=".7">Placeholder photo</text>
+</svg>

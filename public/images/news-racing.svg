@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Team Garuda Racing">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C8A5A"/><stop offset="1" stop-color="#1E4D2B"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".08"/></pattern></defs>
+<rect width="800" height="450" fill="url(#g)"/><rect width="800" height="450" fill="url(#d)"/>
+<circle cx="640" cy="126.00000000000001" r="54" fill="#E0A526" opacity=".35"/>
+<path d="M0 450 L0 244.81539351851853 L184.47685185185185 244.81539351851853 L184.47685185185185 315.7795138888889 L254.3839163237311 315.7795138888889 L254.3839163237311 350.2158564814815 L441.1820987654321 350.2158564814815 L441.1820987654321 301.4577546296296 L552.8755144032922 301.4577546296296 L552.8755144032922 337.83854166666663 L699.9374142661179 337.83854166666663 L699.9374142661179 242.69155092592595 L776.7916666666666 242.69155092592595 L776.7916666666666 344.35011574074076 L892.1831275720165 344.35011574074076 L800 450 Z" fill="#0b1f36" opacity=".45"/>
+<text x="400" y="225" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#fff" opacity=".92">Team Garuda Racing</text>
+
+</svg>

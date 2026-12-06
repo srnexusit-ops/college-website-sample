@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Placements 2026">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2D5F8F"/><stop offset="1" stop-color="#14365C"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".08"/></pattern></defs>
+<rect width="800" height="450" fill="url(#g)"/><rect width="800" height="450" fill="url(#d)"/>
+<circle cx="640" cy="126.00000000000001" r="54" fill="#E0A526" opacity=".35"/>
+<path d="M0 450 L0 289.11979166666663 L195.6406035665295 289.11979166666663 L195.6406035665295 257.722800925926 L348.2957818930041 257.722800925926 L348.2957818930041 333.13136574074076 L520.0437242798354 333.13136574074076 L520.0437242798354 338.67881944444446 L639.8762002743484 338.67881944444446 L639.8762002743484 342.6984953703704 L731.8467078189301 342.6984953703704 L731.8467078189301 238.52372685185188 L832.1075102880659 238.52372685185188 L800 450 Z" fill="#0b1f36" opacity=".45"/>
+<text x="400" y="225" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#fff" opacity=".92">Placements 2026</text>
+
+</svg>
