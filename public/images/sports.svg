@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Sports Complex">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9A4458"/><stop offset="1" stop-color="#5C1F2E"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".08"/></pattern></defs>
+<rect width="800" height="520" fill="url(#g)"/><rect width="800" height="520" fill="url(#d)"/>
+<circle cx="640" cy="145.60000000000002" r="62.4" fill="#E0A526" opacity=".35"/>
+<path d="M0 520 L0 310.907304526749 L156.56747256515774 310.907304526749 L156.56747256515774 376.6201646090535 L229.6042524005487 376.6201646090535 L229.6042524005487 298.0490740740741 L314.02803497942386 298.0490740740741 L314.02803497942386 396.82366255144035 L475.37379972565157 396.82366255144035 L475.37379972565157 376.35133744855966 L620.1641803840878 376.35133744855966 L620.1641803840878 292.483950617284 L708.5020576131687 292.483950617284 L708.5020576131687 328.1844650205761 L842.2187071330591 328.1844650205761 L800 520 Z" fill="#0b1f36" opacity=".45"/>
+<text x="400" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="43" fill="#fff" opacity=".92">Sports Complex</text>
+
+</svg>

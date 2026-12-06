@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Hostels">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4C8A5A"/><stop offset="1" stop-color="#1E4D2B"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".08"/></pattern></defs>
+<rect width="800" height="520" fill="url(#g)"/><rect width="800" height="520" fill="url(#d)"/>
+<circle cx="640" cy="145.60000000000002" r="62.4" fill="#E0A526" opacity=".35"/>
+<path d="M0 520 L0 285.3092078189301 L150.98559670781893 285.3092078189301 L150.98559670781893 410.1640432098766 L252.64831961591221 410.1640432098766 L252.64831961591221 307.92011316872424 L344.59722222222223 307.92011316872424 L344.59722222222223 375.318158436214 L431.87345679012344 375.318158436214 L431.87345679012344 373.5433641975309 L604.2095336076818 373.5433641975309 L604.2095336076818 294.89202674897115 L750.8441358024692 294.89202674897115 L750.8441358024692 345.4382201646091 L944.2258230452676 345.4382201646091 L800 520 Z" fill="#0b1f36" opacity=".45"/>
+<text x="400" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="43" fill="#fff" opacity=".92">Hostels</text>
+
+</svg>

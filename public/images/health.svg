@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Health Centre">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3E8A8A"/><stop offset="1" stop-color="#1F4E5F"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".08"/></pattern></defs>
+<rect width="800" height="520" fill="url(#g)"/><rect width="800" height="520" fill="url(#d)"/>
+<circle cx="640" cy="145.60000000000002" r="62.4" fill="#E0A526" opacity=".35"/>
+<path d="M0 520 L0 362.10349794238687 L167.73122427983537 362.10349794238687 L167.73122427983537 309.5324074074074 L323.51611796982166 309.5324074074074 L323.51611796982166 278.3069958847737 L392.88966049382714 278.3069958847737 L392.88966049382714 283.834670781893 L562.3744855967078 283.834670781893 L562.3744855967078 381.9672839506173 L652.0734739368999 381.9672839506173 L652.0734739368999 287.66779835390946 L763.8179012345679 287.66779835390946 L763.8179012345679 293.6769547325103 L918.204475308642 293.6769547325103 L800 520 Z" fill="#0b1f36" opacity=".45"/>
+<text x="400" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="43" fill="#fff" opacity=".92">Health Centre</text>
+
+</svg>

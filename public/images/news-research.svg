@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="AI Research">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9A4458"/><stop offset="1" stop-color="#5C1F2E"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".08"/></pattern></defs>
+<rect width="800" height="450" fill="url(#g)"/><rect width="800" height="450" fill="url(#d)"/>
+<circle cx="640" cy="126.00000000000001" r="54" fill="#E0A526" opacity=".35"/>
+<path d="M0 450 L0 266.9675925925926 L190.05872770919066 266.9675925925926 L190.05872770919066 286.7511574074074 L371.3398491083676 286.7511574074074 L371.3398491083676 341.6736111111111 L550.6129115226338 341.6736111111111 L550.6129115226338 320.06828703703707 L736.3758573388203 320.06828703703707 L736.3758573388203 340.26851851851853 L855.892061042524 340.26851851851853 L800 450 Z" fill="#0b1f36" opacity=".45"/>
+<text x="400" y="225" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#fff" opacity=".92">AI Research</text>
+
+</svg>

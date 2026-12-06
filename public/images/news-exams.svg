@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Examinations">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6A5A9A"/><stop offset="1" stop-color="#3B2F5C"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".08"/></pattern></defs>
+<rect width="800" height="450" fill="url(#g)"/><rect width="800" height="450" fill="url(#d)"/>
+<circle cx="640" cy="126.00000000000001" r="54" fill="#E0A526" opacity=".35"/>
+<path d="M0 450 L0 335.5109953703704 L173.31310013717422 335.5109953703704 L173.31310013717422 238.83622685185185 L300.47205075445817 238.83622685185185 L300.47205075445817 367.30034722222223 L362.32047325102883 367.30034722222223 L362.32047325102883 264.2366898148148 L465.87482853223594 264.2366898148148 L465.87482853223594 332.97858796296293 L528.028120713306 332.97858796296293 L528.028120713306 246.859375 L721.4758230452676 246.859375 L721.4758230452676 239.21238425925927 L816.1973593964335 239.21238425925927 L800 450 Z" fill="#0b1f36" opacity=".45"/>
+<text x="400" y="225" text-anchor="middle" font-family="Georgia,serif" font-size="38" fill="#fff" opacity=".92">Examinations</text>
+
+</svg>

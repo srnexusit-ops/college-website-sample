@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+@theme {
+  /* Primary: academic navy */
+  --color-brand-50: #EEF3F9;
+  --color-brand-100: #D6E2F0;
+  --color-brand-200: #AFC5DF;
+  --color-brand-500: #2D5F8F;
+  --color-brand-700: #14365C;
+  --color-brand-800: #0F2A49;
+  --color-brand-900: #0A1D33;
+  /* Accent: warm gold. Use gold-500 as a background with brand text, gold-700 for text on light backgrounds. */
+  --color-gold-100: #FBF0D6;
+  --color-gold-400: #EDBB4F;
+  --color-gold-500: #E0A526;
+  --color-gold-700: #8A5A00;
+  /* Neutral background */
+  --color-paper: #FAF8F4;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 9rem; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+body { @apply bg-white font-sans text-slate-700 antialiased; }
+h1, h2, h3, h4 { @apply font-serif text-brand-800; text-wrap: balance; }
+
+:focus-visible { outline: 3px solid var(--color-gold-500); outline-offset: 2px; border-radius: 4px; }
+
+/* Scroll reveal */
+.js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; } }
+
+/* Ticker */
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.ticker-track { animation: ticker 40s linear infinite; }
+.ticker-paused .ticker-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .ticker-track { animation: none; } }
+
+/* Recruiter strip */
+.marquee-track { animation: ticker 35s linear infinite; }
+.marquee:hover .marquee-track, .marquee:focus-within .marquee-track { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; flex-wrap: wrap; } }
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-colors duration-200 disabled:opacity-60; }
+  .btn-primary { @apply bg-gold-500 text-brand-900 hover:bg-gold-400; }
+  .btn-dark { @apply bg-brand-700 text-white hover:bg-brand-800; }
+  .btn-outline { @apply border-2 border-white text-white hover:bg-white hover:text-brand-800; }
+  .btn-outline-dark { @apply border-2 border-brand-700 text-brand-700 hover:bg-brand-700 hover:text-white; }
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-[0.18em] text-gold-700; }
+  .card { @apply rounded-2xl border border-slate-200 bg-white shadow-sm; }
+  .field-label { @apply mb-1.5 block text-sm font-medium text-slate-800; }
+  .field { @apply w-full rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-slate-900 placeholder:text-slate-500 focus:border-brand-500 focus:ring-2 focus:ring-brand-200 focus:outline-none; }
+  .field-error { @apply mt-1.5 text-sm text-red-700; }
+}
+
+@keyframes fadein { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }

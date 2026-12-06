@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Cafeteria">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2D5F8F"/><stop offset="1" stop-color="#14365C"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".08"/></pattern></defs>
+<rect width="800" height="520" fill="url(#g)"/><rect width="800" height="520" fill="url(#d)"/>
+<circle cx="640" cy="145.60000000000002" r="62.4" fill="#E0A526" opacity=".35"/>
+<path d="M0 520 L0 336.5054012345679 L162.1493484224966 336.5054012345679 L162.1493484224966 343.07628600823045 L346.5601851851852 343.07628600823045 L346.5601851851852 288.17803497942384 L423.45884773662556 288.17803497942384 L423.45884773662556 418.32916666666665 L518.8741426611798 418.32916666666665 L518.8741426611798 379.1593106995885 L636.118827160494 379.1593106995885 L636.118827160494 290.0758744855967 L806.1599794238684 290.0758744855967 L800 520 Z" fill="#0b1f36" opacity=".45"/>
+<text x="400" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="43" fill="#fff" opacity=".92">Cafeteria</text>
+
+</svg>

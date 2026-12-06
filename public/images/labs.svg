@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-label="Laboratories">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A56A2D"/><stop offset="1" stop-color="#5C3A14"/></linearGradient>
+<pattern id="d" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#fff" opacity=".08"/></pattern></defs>
+<rect width="800" height="520" fill="url(#g)"/><rect width="800" height="520" fill="url(#d)"/>
+<circle cx="640" cy="145.60000000000002" r="62.4" fill="#E0A526" opacity=".35"/>
+<path d="M0 520 L0 415.7111111111111 L145.4037208504801 415.7111111111111 L145.4037208504801 287.7079218106996 L275.6923868312757 287.7079218106996 L275.6923868312757 317.79115226337444 L375.1664094650206 317.79115226337444 L375.1664094650206 353.8126543209877 L528.3731138545953 353.8126543209877 L528.3731138545953 370.7353909465021 L728.2548868312757 370.7353909465021 L728.2548868312757 297.3001028806584 L793.1862139917696 297.3001028806584 L793.1862139917696 362.691975308642 L906.232938957476 362.691975308642 L800 520 Z" fill="#0b1f36" opacity=".45"/>
+<text x="400" y="260" text-anchor="middle" font-family="Georgia,serif" font-size="43" fill="#fff" opacity=".92">Laboratories</text>
+
+</svg>
